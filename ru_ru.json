@@ -1,0 +1,10 @@
+{
+  "entity.fpvmod.fpv_drone": "FPV дрон",
+  "item.fpvmod.fpv_drone_spawn_egg": "Яйцо призыва FPV дрона",
+  "message.fpvmod.controls": "WASD - лететь, Пробел - вверх, Ctrl - вниз, ЛКМ - сбросить динамит, Shift - выйти",
+  "hud.fpvmod.rec": "REC",
+  "hud.fpvmod.altitude": "ВЫС: %s м",
+  "hud.fpvmod.speed": "СКОР: %s км/ч",
+  "hud.fpvmod.bomb_ready": "ДИНАМИТ: ГОТОВ",
+  "hud.fpvmod.bomb_empty": "ДИНАМИТ: НЕТ"
+}

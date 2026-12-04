@@ -1,0 +1,10 @@
+{
+  "entity.fpvmod.fpv_drone": "FPV Drone",
+  "item.fpvmod.fpv_drone_spawn_egg": "FPV Drone Spawn Egg",
+  "message.fpvmod.controls": "WASD - fly, Space - up, Ctrl - down, Left Click - drop dynamite, Shift - leave",
+  "hud.fpvmod.rec": "REC",
+  "hud.fpvmod.altitude": "ALT: %s m",
+  "hud.fpvmod.speed": "SPD: %s km/h",
+  "hud.fpvmod.bomb_ready": "DYNAMITE: READY",
+  "hud.fpvmod.bomb_empty": "DYNAMITE: EMPTY"
+}
